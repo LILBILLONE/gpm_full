@@ -1,0 +1,39 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bag" x1="201" y1="86" x2="733" y2="1012" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#262626"/>
+      <stop offset="0.45" stop-color="#080808"/>
+      <stop offset="1" stop-color="#171717"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="220" y1="180" x2="709" y2="844" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF1A8"/>
+      <stop offset="0.42" stop-color="#F5C518"/>
+      <stop offset="1" stop-color="#9D6B00"/>
+    </linearGradient>
+    <filter id="shadow" x="88" y="44" width="724" height="1030" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="42" stdDeviation="44" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <path d="M232 96h426c49 0 89 40 89 89v735c0 50-40 90-89 90H232c-49 0-89-40-89-90V185c0-49 40-89 89-89Z" fill="url(#bag)"/>
+    <path d="M180 182c0-25 20-45 45-45h440c25 0 45 20 45 45v103H180V182Z" fill="#0E0E0E"/>
+    <path d="M211 204h468" stroke="#F5C518" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="445" cy="253" r="38" fill="#22C55E"/>
+    <path d="M408 252c24-44 68-43 75 0" stroke="#06140B" stroke-width="10" stroke-linecap="round"/>
+    <path d="M445 253l27-27" stroke="#06140B" stroke-width="12" stroke-linecap="round"/>
+    <text x="450" y="420" text-anchor="middle" fill="#F5C518" font-family="Inter, Arial, sans-serif" font-size="150" font-weight="900" letter-spacing="2">GPM</text>
+    <text x="450" y="500" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="8">FUEL TABS</text>
+    <text x="450" y="575" text-anchor="middle" fill="#9CA3AF" font-family="Inter, Arial, sans-serif" font-size="33" font-weight="600">Fuel Economy Enhancer</text>
+    <path d="M245 644h410c14 0 25 11 25 25v168c0 14-11 25-25 25H245c-14 0-25-11-25-25V669c0-14 11-25 25-25Z" fill="#111111" stroke="url(#gold)" stroke-width="3"/>
+    <text x="450" y="716" text-anchor="middle" fill="#F5C518" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="900">SAVE UP TO 20%</text>
+    <text x="450" y="779" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">30 TABLETS</text>
+    <g opacity="0.95">
+      <ellipse cx="315" cy="905" rx="45" ry="20" fill="#F97316"/>
+      <ellipse cx="414" cy="928" rx="45" ry="20" fill="#F59E0B"/>
+      <ellipse cx="520" cy="904" rx="45" ry="20" fill="#EA580C"/>
+      <ellipse cx="598" cy="946" rx="45" ry="20" fill="#F97316"/>
+    </g>
+    <path d="M174 306c114 34 332 26 542-9" stroke="white" stroke-opacity="0.06" stroke-width="55"/>
+    <path d="M226 116h106c-86 200-90 529-58 844h-42c-34 0-61-27-61-61V171c0-30 25-55 55-55Z" fill="white" opacity="0.045"/>
+  </g>
+</svg>

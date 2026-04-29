@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "benefits": "Beneficios",
+    "pricing": "Precios",
+    "testimonials": "Testimonios",
+    "contact": "Contacto",
+    "order": "Ordenar Ahora",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Cambiar idioma",
+    "es": "🇩🇴 ES",
+    "en": "🇺🇸 EN"
+  },
+  "brand": {
+    "gpm": "GPM",
+    "fuelTabs": "FUEL TABS",
+    "name": "GPM Fuel Tabs",
+    "tagline": "Tecnología que cuida tu motor y tu bolsillo"
+  },
+  "hero": {
+    "badgeIcon": "⚡",
+    "badge": "TECNOLOGÍA CERTIFICADA 2026",
+    "titleBefore": "Ahorra hasta",
+    "titleHighlight": "20%",
+    "titleAfter": "en Combustible",
+    "subtitle": "Tabletas premium diseñadas para optimizar la combustión, limpiar tu motor y reducir el gasto de gasolina desde el primer tanque.",
+    "primary": "Ver Paquetes",
+    "secondary": "¿Cómo funciona?",
+    "imageAlt": "Bolsa negra de GPM Fuel Tabs con tabletas naranjas",
+    "metrics": [
+      { "value": "20%", "label": "Ahorro" },
+      { "value": "+10HP", "label": "Potencia" },
+      { "value": "50%", "label": "Menos Emisiones" }
+    ]
+  },
+  "benefits": {
+    "title": "Por qué elegir GPM Fuel Tabs",
+    "subtitle": "Un pequeño cambio en cada tanque puede transformar el rendimiento completo de tu vehículo.",
+    "items": [
+      { "title": "Ahorro hasta 20%", "description": "Reduce drásticamente tu gasto en gasolina." },
+      { "title": "Mayor Potencia", "description": "Incrementa caballos de fuerza del motor." },
+      { "title": "Eco-Friendly", "description": "Reduce emisiones contaminantes hasta 50%." },
+      { "title": "Motor Limpio", "description": "Elimina y previene depósitos de carbón." },
+      { "title": "Mayor Vida Útil", "description": "Protege motor y todas sus partes." },
+      { "title": "Transferencia Óptima", "description": "Mejor gestión del calor interno." },
+      { "title": "Escape Frío", "description": "Disminuye temperatura del escape." },
+      { "title": "Menos Mantenimiento", "description": "Más tiempo entre servicios." },
+      { "title": "Gasolina Regular", "description": "Olvídate de la gasolina premium." },
+      { "title": "+Performance", "description": "Motor responde más rápido y suave." }
+    ]
+  },
+  "campaign": {
+    "badge": "CONCEPTO VISUAL GPM",
+    "title": "Energía de alto impacto, presentada con acabado premium",
+    "subtitle": "Tomamos la fuerza de tus artes originales y la llevamos a una experiencia web más limpia, moderna y enfocada en vender.",
+    "cards": [
+      {
+        "eyebrow": "Beneficios claros",
+        "title": "Todo lo importante, sin saturar",
+        "description": "Ahorro, potencia, motor limpio y menos emisiones se presentan como mensajes escaneables para que el cliente entienda rápido el valor.",
+        "imageAlt": "Arte promocional de GPM Fuel Tabs con beneficios, boquilla de gasolina y bolsas del producto"
+      },
+      {
+        "eyebrow": "Ahorro visible",
+        "title": "Una promesa directa: gastar menos",
+        "description": "La estética dorada y automotriz refuerza el mensaje comercial sin perder el tono elegante de una marca internacional.",
+        "imageAlt": "Arte promocional de GPM Fuel Tabs sobre reducción de consumo y ahorro de dinero"
+      }
+    ]
+  },
+  "pricing": {
+    "badgeIcon": "💰",
+    "badge": "ELIGE TU PAQUETE",
+    "title": "Invierte una vez, ahorra siempre",
+    "subtitle": "Paquetes pensados para probar, mantener o maximizar el ahorro de cada vehículo.",
+    "popularBadge": "MÁS POPULAR",
+    "bestValue": "MEJOR VALOR",
+    "orderWhatsapp": "Ordenar por WhatsApp",
+    "wantPackage": "¡Quiero Este Paquete!",
+    "whatsappMessage": "Hola José Ángel, quiero ordenar el paquete {{packageName}} de GPM Fuel Tabs",
+    "secure": "Pago seguro · Envío disponible · Garantía de satisfacción",
+    "oldPrice": "$149.97",
+    "packages": [
+      {
+        "name": "Básico",
+        "quantity": "1 bolsa · 30 tabletas",
+        "price": "$49.99",
+        "messageName": "Básico",
+        "bullets": ["Ideal para probar el producto", "Hasta 30 tanques tratados", "Ahorro desde el primer uso", "Compatible con gasolina regular", "Soporte por WhatsApp"]
+      },
+      {
+        "name": "Popular",
+        "quantity": "3 bolsas · 90 tabletas",
+        "price": "$119.99",
+        "messageName": "Popular",
+        "bullets": ["Mejor balance entre precio y ahorro", "Hasta 90 tanques tratados", "Descuento por volumen", "Rutina completa para 3 meses", "Motor más limpio", "Mejor respuesta al acelerar", "Menos emisiones", "Asesoría personalizada"]
+      },
+      {
+        "name": "Premium",
+        "quantity": "6 bolsas · 180 tabletas",
+        "price": "$219.99",
+        "messageName": "Premium",
+        "bullets": ["Mayor descuento por unidad", "Hasta 180 tanques tratados", "Perfecto para familia o flotilla", "Ahorro prolongado", "Protección constante del motor", "Menor mantenimiento", "Envío prioritario disponible", "Seguimiento premium"]
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Lo que dicen nuestros clientes",
+    "subtitle": "Resultados reales de conductores que optimizan cada tanque.",
+    "previous": "Testimonio anterior",
+    "next": "Siguiente testimonio",
+    "goTo": "Ir al testimonio",
+    "items": [
+      { "name": "Carlos M.", "city": "Santo Domingo, RD", "quote": "Increíble producto, ahorro unos $2,000 pesos al mes en gasolina y el motor se siente mucho más suave." },
+      { "name": "Maria L.", "city": "Santiago, RD", "quote": "Mi carro jala mejor y gasta menos. Lo recomiendo 100% para quien maneja todos los días." },
+      { "name": "Roberto A.", "city": "New York, USA", "quote": "Been using it for 3 months and my fuel costs dropped significantly. The engine response feels cleaner." },
+      { "name": "Ana P.", "city": "Miami, USA", "quote": "Best investment for my car. Engine runs smoother than ever and I visit the pump less often." }
+    ]
+  },
+  "contact": {
+    "title": "¿Tienes preguntas?",
+    "subtitle": "Escríbenos y te ayudamos a elegir el paquete ideal para tu vehículo.",
+    "fullName": "Nombre completo",
+    "email": "Email",
+    "phone": "Teléfono",
+    "message": "Mensaje",
+    "submit": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "success": "Mensaje enviado. Te contactaremos muy pronto.",
+    "whatsapp": "WhatsApp disponible",
+    "whatsappButton": "Abrir WhatsApp",
+    "hours": "Lunes a sábado · 9:00 AM - 7:00 PM",
+    "location": "República Dominicana",
+    "person": "José Angel Rivas",
+    "phoneValue": "829.916.0474",
+    "errors": {
+      "name": "Escribe tu nombre completo.",
+      "email": "Escribe un email válido.",
+      "phone": "Escribe tu teléfono.",
+      "message": "El mensaje debe tener al menos 10 caracteres."
+    }
+  },
+  "whatsapp": {
+    "label": "Abrir chat de WhatsApp",
+    "tooltip": "¡Escríbenos ahora!",
+    "message": "Hola, me interesa GPM Fuel Tabs"
+  },
+  "footer": {
+    "quickLinks": "Links rápidos",
+    "contact": "Contacto",
+    "social": "Redes sociales",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "tiktok": "TikTok",
+    "copyright": "© 2026 GPM Fuel Tabs · José Angel Rivas · Todos los derechos reservados"
+  }
+}

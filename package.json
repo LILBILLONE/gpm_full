@@ -1,0 +1,39 @@
+{
+  "name": "gpm-fuel-tabs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^5.1.1",
+    "framer-motion": "latest",
+    "i18next": "latest",
+    "lucide-react": "latest",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-i18next": "latest",
+    "react-router-dom": "latest",
+    "tailwindcss": "^4.0.0",
+    "three": "latest",
+    "@react-three/drei": "latest",
+    "@react-three/fiber": "latest",
+    "vite": "^6.4.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "eslint": "latest",
+    "eslint-plugin-react-hooks": "latest",
+    "eslint-plugin-react-refresh": "latest",
+    "globals": "latest",
+    "typescript": "~5.7.2",
+    "typescript-eslint": "latest"
+  }
+}
